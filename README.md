@@ -2,7 +2,8 @@
 
 **Estudiante:** Copa Herrera Luis Germán · Ingeniería de Sistemas · Sexto semestre  
 **Proyecto:** Nexora Studio 3.1 — Asistente de inteligencia artificial local  
-**Fecha:** 17 de diciembre de 2026
+**Fecha:** 17 de diciembre de 2026  
+**Repositorio de entrega:** [https://github.com/lxisherrera/actividad5-disenoweb2-copa](https://github.com/lxisherrera/actividad5-disenoweb2-copa)
 
 ## 1. Proyecto base
 
@@ -138,6 +139,7 @@ La actividad fortalece la adaptabilidad digital al integrar un modelo de lenguaj
 
 ## Referencias
 
+- Repositorio de entrega (Nexora AI): https://github.com/lxisherrera/actividad5-disenoweb2-copa
 - Repositorio original: https://github.com/waldsterbenn/ollama-my-frontend
 - Ollama: https://docs.ollama.com/
 - API de chat: https://docs.ollama.com/api/chat
