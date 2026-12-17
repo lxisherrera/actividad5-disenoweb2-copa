@@ -6,9 +6,9 @@ import {
   Ollama,
   ShowRequest,
   ShowResponse,
-} from "ollama";
+} from "ollama/browser";
 
-const ollama_addr = `http://${window.location.hostname}:${11434}`;
+const ollama_addr = window.location.origin;
 
 export const sendMessageToBot = async (
   history: Message[],
